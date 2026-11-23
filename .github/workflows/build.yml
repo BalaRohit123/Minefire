@@ -36,7 +36,12 @@ jobs:
       - name: Build debug APK
         run: |
           cd "$PROJECT"
-          gradle assembleDebug --no-daemon --stacktrace
+          set +e
+          gradle assembleDebug --no-daemon --stacktrace > build.log 2>&1
+          code=$?
+          grep -E "^e: " build.log | head -30 | while read -r line; do echo "::error::$line"; done
+          tail -40 build.log
+          exit $code
 
       - uses: actions/upload-artifact@v4
         with:
