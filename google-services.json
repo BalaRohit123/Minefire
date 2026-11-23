@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424240331104",
+    "project_id": "minefire-cac1e",
+    "storage_bucket": "minefire-cac1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424240331104:android:bcc606239a9e9ca94f8605",
+        "android_client_info": {
+          "package_name": "com.minefire.game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsUF1sibyTaOz3iWiit7feobRw0orzygw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
